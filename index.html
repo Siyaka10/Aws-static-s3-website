@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="John's Portfolio - Web Developer">
+    <title>John's Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        section {
+            padding: 50px 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            color: #007bff;
+            opacity: 0;
+            animation: fadeIn 1.5s forwards;
+        }
+
+        .project-list, .review-list {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        .project, .review {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 30%;
+            text-align: center;
+            opacity: 0;
+            animation: fadeInUp 1.5s forwards;
+        }
+
+        .review {
+            font-style: italic;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>John Doe</h1>
+            <p>Web Developer & Designer</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hello! I am John, a passionate web developer with experience in creating dynamic and interactive websites. I specialize in front-end and back-end development, providing unique solutions to businesses and individuals.</p>
+        </div>
+    </section>
+
+    <section class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-list">
+                <div class="project">
+                    <h3>Project 1: E-Commerce Website</h3>
+                    <p>An online store built with React and Node.js for seamless shopping experience.</p>
+                </div>
+                <div class="project">
+                    <h3>Project 2: Personal Blog</h3>
+                    <p>A minimalist blog platform built with HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="project">
+                    <h3>Project 3: Portfolio Website</h3>
+                    <p>A personal portfolio showcasing my projects, skills, and experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2>Client Reviews</h2>
+            <div class="review-list">
+                <div class="review">
+                    <p>"John is an incredible developer! He delivered our project on time and exceeded expectations."</p>
+                    <strong>- Sarah, CEO</strong>
+                </div>
+                <div class="review">
+                    <p>"Amazing work on the e-commerce site. The user experience is top-notch!"</p>
+                    <strong>- Mark, Entrepreneur</strong>
+                </div>
+                <div class="review">
+                    <p>"John brought great ideas to the table and made the whole process enjoyable!"</p>
+                    <strong>- Anna, Product Manager</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 John Doe | All rights reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
